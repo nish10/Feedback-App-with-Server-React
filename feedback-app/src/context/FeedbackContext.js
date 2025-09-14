@@ -21,9 +21,10 @@ export const FeedbackProvider = ({ children }) => {
       'http://localhost:5000/feedback?_sort=id&_order=desc',
     )
     const data = await response.json()
-
-    setFeedback(data)
-    setIsLoading(false)
+    setTimeout(() => {
+      setFeedback(data)
+      setIsLoading(false)
+    }, 1000)
   }
 
   const deleteFeedback = (id) => {
