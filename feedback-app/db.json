@@ -19,6 +19,16 @@
       "id": "7b73",
       "rating": 8,
       "text": "This is a second feedback added via post request"
+    },
+    {
+      "id": "dbe8",
+      "text": "Add new feedback",
+      "rating": 10
+    },
+    {
+      "id": "fbdd",
+      "text": "This is a new string feedback",
+      "rating": 10
     }
   ]
 }
